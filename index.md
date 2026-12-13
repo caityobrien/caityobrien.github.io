@@ -39,7 +39,7 @@ I need to fill this in but will probably do it at the last minute like I usually
          <a href="/shelfy/" class="btn-primary">Explore Shelfy -></a>
    </div>
    <div class="project-preview">
-      <img src="/assets/shelfy-preview.png"
+      <img src="/assets/images/shelfy-home.png"
            alt="Shelfy application interface">
    </div>
 </div>
