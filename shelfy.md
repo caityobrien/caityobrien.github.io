@@ -18,18 +18,19 @@ permalink: /shelfy/
 
 ## About Shelfy
 
-Shelfy is a cozy, cabin-inspired Android app for keeping track of an inventory of items, from a collection to craft supplies to tools in the garage. Shelfy started as a project in my Mobile Architect and Programming class and grew into my capstone project, where I rebuilt it with professional architecture, faster search, and offline support.<br>
-<br>
+Shelfy is a cozy, cabin-inspired Android app for keeping track of an inventory of items, from an enthusiast's collection to craft supplies to tools in the garage or materials for a DIY build. Shelfy started as a project in my Mobile Architect and Programming class and grew into my capstone project, where I rebuilt it with professional architecture, faster search, and offline support.
+
 **Highlights**
+
   - **Works offline:** a local SQLite database (Room) syncs with the cloud in pages, so your inventory is always available, even with no signal
   - **Instant search:** a radix trie with debounced input finds items by any word in their name, no matter how large the inventory grows
   - **Clean architecture:** MVVM with a repository layer, so every screen is testable and all cloud access goes through one place
   - **Built for security:** per-user access, validated data, and enforced limits in Firestore security rules, plus local data wiped on sign-out
-  - **Your inventory, your way:** custom attributes like price, expiration date, color, plus QR codes and low-stock alerts<br>
-  <br>
-**Built with:** Java - Android (MVVM, LiveData, Room) - Firebase Authentication & Cloud Firestore - JUnit<br>
-<br>
-**What's next:** I'm preparing Shelfy for release on the Google Play Store.<br>
+  - **Your inventory, your way:** custom attributes like price, expiration date, color, plus QR codes and low-stock alerts
+
+**Built with:** Java - Android (MVVM, LiveData, Room) - Firebase Authentication & Cloud Firestore - JUnit
+
+**What's next:** I'm preparing Shelfy for release on the Google Play Store.
 
 ### A Look Inside Shelfy
 
