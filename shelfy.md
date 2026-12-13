@@ -18,6 +18,10 @@ permalink: /shelfy/
 
 ## About Shelfy
 
+### A Look Inside Shelfy
+
+{% include screenshot-gallery.html images=site.data.shelfy_screenshots %}
+
 ## Shelfy: The Original
 
 {% include artifact-panel.html url="https://github.com/cobrien-snhu/Shelfy/tree/original-artifact" %}
