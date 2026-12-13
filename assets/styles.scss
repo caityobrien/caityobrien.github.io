@@ -274,6 +274,55 @@ html {
   border: none;
 }
 
+// screenshot gallery
+.screenshot-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  padding: 24px;
+  margin: 24px 0 48px;
+  background-color: $surfaceColour;
+  border: 1px solid $surfaceColour;
+  border-radius: 16px;
+}
+
+.screenshot-item img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  border: 1px solid $borderColour;
+  transition: transform 0.2s ease;
+}
+
+.screenshot-item a:hover img {
+  transform: translateY(-4px);
+}
+
+.screenshot-item figcaption {
+  color: $secondaryTextColour;
+  font-size: 0.85rem;
+  font-weight: 500;
+  margin-top: 12px;
+}
+
+@media (max-width: 768px) {
+  .screenshot-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    padding: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .screenshot-gallery {
+    grid-template-columns: 1fr;
+  }
+  .screenshot-item {
+    max-width: 280px;
+    margin: 0 auto;
+  }
+}
 
 
 
