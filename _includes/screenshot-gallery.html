@@ -1,0 +1,18 @@
+<div class="screenshot-gallery">
+  {% for screenshot in include.images %}
+    <figure class="screenshot-item">
+      <a href="{{ screenshot.src | relative_url }}"
+        target="_blank"
+        rel="noopener noreferrer">
+        <img
+          src="{{ screenshot.src | relative_url }}"
+          alt="{{ screenshot.alt | escape }}"
+          loading="lazy">
+      </a>
+
+      <figcaption>
+        {{ screenshot.caption }}
+      </figcaption>
+    </figure>
+  {% endfor %}
+</div>
