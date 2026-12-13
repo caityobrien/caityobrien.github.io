@@ -1,1 +1,11 @@
+-src: /assets/images/shelfy-home.webp
+ alt: Shelfy home screen
+ caption: Home
 
+-src: /assets/images/shelfy-inventory.webp
+ alt: Shelfy inventory management screen
+ caption: Inventory
+
+-src: /assets/images/shelfy-profile.webp
+ alt: Shelfy profile management screen
+ caption: Profile
