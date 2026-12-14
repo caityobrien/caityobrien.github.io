@@ -29,12 +29,13 @@ For me, software development is an opportunity to turn curiosity into something 
 
 ## Professional Self-Assessment
 
-Throughout my academic journey, I've developed applications using Java, C++, and Python, worked with local and cloud-based databases, and explored game development using Unreal Engine and OpenGL. 
+Throughout my academic journey, I've developed applications using Java, C++, and Python, worked with local and cloud-based databases, and explored game development using Unreal Engine and OpenGL. I've always preferred a creative problem-solving solution rather than admit defeat and fold my cards.
 
-During my very first CS class, Intro to Struct Databases DAD-220, I ran into a snag in week 4 and couldn't complete an assignment where I needed to import data from a .csv into tables. I had reached out to my professor and after a few emails back-and-forth, he was also unable to figure out why I was encountering these issues and said I could skip the import step and complete the rest of the assignment as much as I could. However, being the stubborn person I am and having a little bit of excel knowledge, I decided to write a formula that created the syntax required to "manually" import 38,159 records all at once:
+For example, during my very first CS class, Intro to Struct Databases DAD-220, I ran into a snag in week 4 and couldn't complete an assignment where I needed to import data from a .csv into tables. I had reached out to my professor and after a few emails back-and-forth, he was also unable to figure out why I was encountering these issues and said I could skip the import step and complete the rest of the assignment as much as I could. However, being the stubborn person I am and having a little bit of excel knowledge, I decided to write a formula that created the syntax required to "manually" import 38,159 records all at once:
 
 <img src="/assets/images/DAD220_Example.png"
-     alt="Example from DAD 220 class">
+     alt="Example from DAD 220 class"
+     width="600">
 
 My capstone project, Shelfy, reflects my growth as a developer and my ability to transform an existing application into a more scalable, secure, and user-centered product.
 
