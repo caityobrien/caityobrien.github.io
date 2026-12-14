@@ -26,7 +26,8 @@ Shelfy is a cozy, cabin-inspired Android app for keeping track of an inventory o
   - **Instant search:** a radix trie with debounced input finds items by any word in their name, no matter how large the inventory grows
   - **Clean architecture:** MVVM with a repository layer, so every screen is testable and all cloud access goes through one place
   - **Built for security:** per-user access, validated data, and enforced limits in Firestore security rules, plus local data wiped on sign-out
-  - **Your inventory, your way:** custom attributes like price, expiration date, color, plus QR codes and low-stock alerts
+  - **Your inventory, your way:** custom attributes like price, expiration date, color, and more
+  - **Features:** generate QR codes for fast look-up and editing, low-stock alerts to keep you informed, a dashboard on the home-page to keep you updated when changes happen
 
 **Built with:** Java - Android (MVVM, LiveData, Room) - Firebase Authentication & Cloud Firestore - JUnit
 
@@ -54,7 +55,30 @@ Shelfy is a cozy, cabin-inspired Android app for keeping track of an inventory o
     </div>
   </div>
   <div class="enhancement-content" markdown="1">
-    <!-- narrative goes here -->
+
+**Initial Plan:**
+**Architecture**
+  - MVVM refactor of every screen: Fragments -> ViewModels -> Repositories -> data sources
+    <img src="/assets/images/OriginalArchitecture.png"
+         alt="Shelfy's original architecture"
+         width="600>
+    <img src="/assets/images/git_grep.png"
+         alt="The planned architecture"
+         width="600>
+  - RemoteDataSource as the only class that talks to Firebase (confirmed with git grep)
+    <img src="/assets/images/git_grep.png"
+         alt="Ran git grep to confirm only one file contacts the cloud"
+         width="600>
+  - Singleton repositories (Inventory, User, Auth) with shared LiveData
+  - DataCallback interface and ReauthRequiredException, so Firebase types never leaves the data layer
+
+**Custom Attributes**
+*Pushed to Enhancement Two*
+  - 14 built-in attributes, with a max of 10 per item
+  - Wheel picker (NumberPicker) to choose an attribute
+  - Typed inputs: number keypad for numbers, date picker for dates
+  - AttributeValidator: checks types, length, count, and unknown keys, with unit tests
+    
   </div>
 {% include artifact-panel.html url="https://github.com/cobrien-snhu/Shelfy/tree/enhancement-one" %}
 </section>
@@ -87,4 +111,21 @@ Shelfy is a cozy, cabin-inspired Android app for keeping track of an inventory o
     <!-- narrative goes here -->
   </div>
 {% include artifact-panel.html url="https://github.com/cobrien-snhu/Shelfy/tree/enhancement-three" %}
+
+## Other work completed
+
+**Login and accounts**
+  - Stay signed in: reopening the app skips login, even offline (win for Guests)
+  - LoginViewModel handles sign-in, sign-up, guest login, loading state, and errors
+  - Sign out that clears the back stack
+  - Guest sign-out warning: guest items can't be recovered
+  - Data cleanup on sign-out: repositories reset and the local database is wiped
+
+**Screens and behavior**
+  - HomeViewModel for the dashboard (MediatorLiveData for counts, Transformation.map for the welcome name)
+  - Low-stock alerts as local notifications, replacing SMS requirement from the original assignment rubric
+  - Snackbar feedback throughout the app, styled in the theme, replacing all Toasts
+  - QR Scanner permissions: asks once, no repeated dialogs, plus a Snackbar with a Settings shortcut
+  - QR code sharing fix: read permissions granted to the receiving app
+  - Forced light mode (for now), bottom nav height fix, UI polish
 </section>
