@@ -12,7 +12,7 @@ navigation_header:
   url: /#about
 - title: Projects
   url: /#projects
-- title: Skills
-  url: /#skills
-- title: Contact
-  url: /#contact
+# - title: Skills
+#   url: /#skills
+# - title: Contact
+#   url: /#contact
