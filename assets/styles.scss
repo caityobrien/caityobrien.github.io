@@ -145,6 +145,17 @@ html {
   color: $accentColour;
 }
 
+// global code block styling
+.typeset pre {
+  background-color: $codeBackgroundColour;
+    border: 1px solid $borderColour;
+    border-radius: 8px;
+    padding: 16px;
+    overflow-x: auto;
+    font-size: 0.85rem;
+    line-height: 1.6;
+}
+
 // Featured project card
 .project-card {
   display: grid;
