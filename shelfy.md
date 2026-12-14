@@ -228,32 +228,31 @@ This was met by Firestore rules like owner-only access, a get/list split, an enf
 
 <section class="enhancement" id="additional-improvements" markdown="1">
   
-  ## Additional Improvements
+## Additional Improvements
 
-  Development continued beyond the three planned capstone enhancements. The tagged versions preserve the application at each enhancement milestone, while the latest version incorporates additional functionality, usability improvements, and bug fixes made throughout the development process.
-  
-  **Login and accounts**
-    - Stay signed in: reopening the app skips login, even offline (win for Guests)
-    - LoginViewModel handles sign-in, sign-up, guest login, loading state, and errors
-    - Sign out that clears the back stack
-    - Guest sign-out warning: guest items can't be recovered
-    - Data cleanup on sign-out: repositories reset and the local database is wiped
-  
-  **Screens and behavior**
-    - HomeViewModel for the dashboard (MediatorLiveData for counts, Transformation.map for the welcome name)
-    - Low-stock alerts as local notifications, replacing SMS requirement from the original assignment rubric
-    - Snackbar feedback throughout the app, styled in the theme, replacing all Toasts
-    - QR Scanner permissions: asks once, no repeated dialogs, plus a Snackbar with a Settings shortcut
-    - QR code sharing fix: read permissions granted to the receiving app
-    - Forced light mode (for now), bottom nav height fix, UI polish
+Development continued beyond the three planned capstone enhancements. The tagged versions preserve the application at each enhancement milestone, while the latest version incorporates additional functionality, usability improvements, and bug fixes made throughout the development process.
 
-  **Profile and notifications**
-    - Change email with a verification link and password re-authentication
-    - Guest settings persist
-    - Data minimization: removed the SEND_SMS permission and stopped collecting phone numbers
-    - Sensitive changes require a recent sign-in, and email changes must be verified before they take effect
-    - Friendly auth errors: users never see raw Firebase error messages
+**Login and accounts**
+  - Stay signed in: reopening the app skips login, even offline (win for Guests)
+  - LoginViewModel handles sign-in, sign-up, guest login, loading state, and errors
+  - Sign out that clears the back stack
+  - Guest sign-out warning: guest items can't be recovered
+  - Data cleanup on sign-out: repositories reset and the local database is wiped
 
+**Screens and behavior**
+  - HomeViewModel for the dashboard (MediatorLiveData for counts, Transformation.map for the welcome name)
+  - Low-stock alerts as local notifications, replacing SMS requirement from the original assignment rubric
+  - Snackbar feedback throughout the app, styled in the theme, replacing all Toasts
+  - QR Scanner permissions: asks once, no repeated dialogs, plus a Snackbar with a Settings shortcut
+  - QR code sharing fix: read permissions granted to the receiving app
+  - Forced light mode (for now), bottom nav height fix, UI polish
+
+**Profile and notifications**
+  - Change email with a verification link and password re-authentication
+  - Guest settings persist
+  - Data minimization: removed the SEND_SMS permission and stopped collecting phone numbers
+  - Sensitive changes require a recent sign-in, and email changes must be verified before they take effect
+  - Friendly auth errors: users never see raw Firebase error messages
   
   {% include artifact-panel.html url="https://github.com/cobrien-snhu/Shelfy/tree/enhancedVersion" %}
 </section>
