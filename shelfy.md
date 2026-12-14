@@ -62,11 +62,15 @@ Shelfy is a cozy, cabin-inspired Android app for keeping track of an inventory o
 
   - MVVM refactor of every screen: Fragments -> ViewModels -> Repositories -> data sources
     
+    Original Architecture:
+    
     <img src="/assets/images/OriginalArchitecture.png"
          alt="Shelfy's original architecture"
          width="600">
 
-    <img src="/assets/images/git_grep.png"
+    Planned Architecture:
+    
+    <img src="/assets/images/PlannedArchitecture.png"
          alt="The planned architecture"
          width="600">
   
