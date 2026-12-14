@@ -57,23 +57,32 @@ Shelfy is a cozy, cabin-inspired Android app for keeping track of an inventory o
   <div class="enhancement-content" markdown="1">
 
 **Initial Plan:**
+
 **Architecture**
+
   - MVVM refactor of every screen: Fragments -> ViewModels -> Repositories -> data sources
+    
     <img src="/assets/images/OriginalArchitecture.png"
          alt="Shelfy's original architecture"
-         width="600>
+         width="600">
+
     <img src="/assets/images/git_grep.png"
          alt="The planned architecture"
-         width="600>
+         width="600">
+  
   - RemoteDataSource as the only class that talks to Firebase (confirmed with git grep)
+  
     <img src="/assets/images/git_grep.png"
          alt="Ran git grep to confirm only one file contacts the cloud"
-         width="600>
+         width="600">
+  
   - Singleton repositories (Inventory, User, Auth) with shared LiveData
   - DataCallback interface and ReauthRequiredException, so Firebase types never leaves the data layer
 
 **Custom Attributes**
+
 *Pushed to Enhancement Two*
+
   - 14 built-in attributes, with a max of 10 per item
   - Wheel picker (NumberPicker) to choose an attribute
   - Typed inputs: number keypad for numbers, date picker for dates
