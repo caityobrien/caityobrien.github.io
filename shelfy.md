@@ -228,7 +228,9 @@ This was met by Firestore rules like owner-only access, a get/list split, an enf
 
 <section class="enhancement" id="additional-improvements" markdown="1">
   
-  ## Don'tcha Know?
+  ## Additional Improvements
+
+  Development continued beyond the three planned capstone enhancements. The tagged versions preserve the application at each enhancement milestone, while the latest version incorporates additional functionality, usability improvements, and bug fixes made throughout the development process.
   
   **Login and accounts**
     - Stay signed in: reopening the app skips login, even offline (win for Guests)
@@ -244,5 +246,14 @@ This was met by Firestore rules like owner-only access, a get/list split, an enf
     - QR Scanner permissions: asks once, no repeated dialogs, plus a Snackbar with a Settings shortcut
     - QR code sharing fix: read permissions granted to the receiving app
     - Forced light mode (for now), bottom nav height fix, UI polish
-    
+
+  **Profile and notifications**
+    - Change email with a verification link and password re-authentication
+    - Guest settings persist
+    - Data minimization: removed the SEND_SMS permission and stopped collecting phone numbers
+    - Sensitive changes require a recent sign-in, and email changes must be verified before they take effect
+    - Friendly auth errors: users never see raw Firebase error messages
+
+  
+  {% include artifact-panel.html url="https://github.com/cobrien-snhu/Shelfy/tree/enhancedVersion" %}
 </section>
