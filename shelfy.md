@@ -58,9 +58,9 @@ Shelfy is a cozy, cabin-inspired Android app for keeping track of an inventory o
 
 ### Narrative
     
-My main goal for the first enhancement was to implement an MVVM architecture where only one class would have access to the remote database, in this case, Firestore, which helps in keeping one source of truth for the entire flow of data.
+My main goal for the first enhancement was to implement an MVVM architecture where only one class would have access to the remote database, in this case, Firestore, which helps maintain a single source of truth for the entire flow of data.
 
-I was woefully unprepared for how much work this was going to be and therefore, needed to push the custom attributes "to the next sprint" (enhancement two). I did get some initial Firestore rules set up in this enhancement though, which was something I originally planned in Enhancement Three. Specifically, the rules would check that the request userId attempting to create/read/write was the same userId assigned to that resource.
+I was woefully unprepared for how much work this was going to be and therefore needed to push the custom attributes "to the next sprint" (enhancement two). I did get some initial Firestore rules set up in this enhancement though, which was something I originally planned in Enhancement Three. Specifically, the rules would check that the user ID associated with the request to create, read, or write was the same userId assigned to that resource.
 
 #### Architecture
 
@@ -85,7 +85,7 @@ I was woefully unprepared for how much work this was going to be and therefore, 
          width="600">
   
   - Singleton repositories (Inventory, User, Auth) with shared LiveData
-  - DataCallback interface and ReauthRequiredException, so Firebase types never leaves the data layer
+  - DataCallback interface and ReauthRequiredException, so Firebase types never leave the data layer
 
 #### Custom Attributes
 
@@ -98,7 +98,7 @@ I was woefully unprepared for how much work this was going to be and therefore, 
 
 ### Course outcomes
 
-These enhancements demonstrated my ability to implement a cleaner, more structured code base that would ensure a single source of truth. Additionally, I was able to show I could prioritize work when met with a deadline I wasn't going to meet and address that concern honestly with leadership (my professor).
+These enhancements demonstrated my ability to implement a cleaner, more structured codebase that would ensure a single source of truth. Additionally, I was able to show I could prioritize work when met with a deadline I was unable to meet and address that concern honestly with leadership (my professor).
 
 **Course outcomes 1 and 5 were my strongest in this enhancement:**
 
@@ -106,18 +106,18 @@ These enhancements demonstrated my ability to implement a cleaner, more structur
 
 > Employ strategies for building collaborative environments that enable diverse audiences to support organizational decision-making in the field of computer science.
 
-This was met because I implemented an architecture that allows a collaborative environment (can work on UI, logic, and data independently), the Firebase gateway gives reviewers one place to audit data access, and the feature branches, tags, and step-by-step commits provide a clear history.
+I met this outcome by implementing an architecture that supports a collaborative development environment (can work on UI, logic, and data independently), the Firebase gateway gives reviewers one place to audit data access, and the feature branches, tags, and step-by-step commits provide a clear history.
 
 **Course Outcome 5:**
 
 > Develop a security mindset that anticipates adversarial exploits in software architecture and designs to expose potential vulnerabilities, mitigate design flaws, and ensure privacy and enhanced security of data and resources.
 
-This was met because I started Firestore rules early with the uid check and enforced attribute limits in the UI, ViewModel, and server thus practicing defense in depth.
+This was met because I started Firestore rules early with the UID check and enforced attribute limits in the UI, ViewModel, and server, thus practicing defense in depth.
     
   Firestore Rules:<br>
   
   <img src="/assets/images/EnhancementOne_FirestoreRules.png"
-       alt="Shelfy's original architecture"
+       alt="Firestore Rules in Enhancement One"
        width="600">
     
   </div>
@@ -131,20 +131,20 @@ This was met because I started Firestore rules early with the uid check and enfo
     <span class="enhancement-number">02</span>
     <div>
       <span class="section-eyebrow">Enhancement Two</span>
-      <h2>Algorithms and Data Structure</h2>
+      <h2>Algorithms and Data Structures</h2>
     </div>
   </div>
   <div class="enhancement-content" markdown="1">
 
 ### Narrative
 
-The first goal for this enhancement was to implement a Radix Trie for the search functionality in the inventory screen to make searching less expensive since the list would sort and re-sort with every keystroke. The second goal was to set up a DiffUtil / ListAdapter for the Recycler View. Half of this was done in the first enhancement since I had to move the code for the filters from the InventoryFragment to the InventoryAdapter while restructuring as part of the MVVM work. The rest was completed after the RadixTrie code was finished and tested.
+The first goal for this enhancement was to implement a Radix Trie for the search functionality in the inventory screen to make searching less expensive since the list would sort and re-sort with every keystroke. The second goal was to set up a DiffUtil / ListAdapter for the RecyclerView. Half of this was done in the first enhancement since I had to move the code for the filters from the InventoryFragment to the InventoryAdapter while restructuring as part of the MVVM work. The rest was completed after the RadixTrie implementation was finished and tested.
 
-I completed the custom attributes from the last enhancement. The user will be able to pick pre-defined custom attributes per item. I currently only have 14 options, but I plan on expanding that. Some unplanned work I did was I updated the UI colors and restructured the inventory_activity.xml and row_item.xml to look more friendly. I also wrote some JUnit tests to test the RadixTrie and while I don’t consider that “unplanned” work, it was not in my enhancement plan, but it is relative to the success of my enhancement.
+I completed the custom attributes from the last enhancement. The user will be able to pick predefined custom attributes per item. I currently only have 14 options, but I plan on expanding that. As part of my unplanned work, I updated the UI colors and restructured the inventory_activity.xml and row_item.xml to look more friendly. I also wrote JUnit tests to validate the RadixTrie implementation. Although testing was not explicitly included in my enhancement plan, it was essential to the success of this enhancement.
 
 #### Improve Inventory Search
 
-  - Implemented Radix Trie search: The list would tear-down and rebuild with every keystroke which costed O(n*m). The radix trie with edge splitting and the debounced search changed that to O(k+r)
+  - Implemented Radix Trie search: The list would tear down and rebuild with every keystroke which cost O(n x m). The radix trie with edge splitting and the debounced search changed that to O(k + r)
   - Multi-word search: using set intersection ("claw ham")
 
 #### Improve List Building
@@ -156,7 +156,7 @@ I completed the custom attributes from the last enhancement. The user will be ab
 
 ### Course outcomes
 
-This enhancement helped demonstrate my ability to have a data mindset by effectively implementing methods that lower computing costs, reduce unnecessary data usage, and apply good practices that will delivery a good user experience.
+This enhancement helped demonstrate my ability to have a data mindset by effectively implementing methods that lower computing costs, reduce unnecessary data usage, and apply good practices that will deliver a good user experience.
 
 **Course outcomes 2 and 3 were my strongest in this enhancement:**
 
@@ -170,7 +170,7 @@ I explained the complexity of this functionality for both audiences: using Big-O
 
 > Design and evaluate computing solutions that solve a given problem using algorithmic principles and computer science practices and standards appropriate to its solution while managing the trade-offs involved in design choices.
 
-I met these course outcome because I was able to identify design and trade-offs. I chose the Radix Trie over the standard trie (memory) and a sorted array (speed). I accepted the prefix-matching and rebuild-on-change as deliberate trade-offs. The search improved from O(n*m) to O(k+r) with debounce reducing how often it runs.
+I met these course outcomes because I was able to identify design alternatives and their trade-offs. I chose the Radix Trie over the standard trie (memory) and a sorted array (speed). I accepted the prefix-matching and rebuild-on-change as deliberate trade-offs. The search improved from O(n x m) to O(k + r) with debounce reducing how often it runs.
     
   </div>
 {% include artifact-panel.html url="https://github.com/cobrien-snhu/Shelfy/tree/enhancement-two" %}
@@ -190,7 +190,7 @@ I met these course outcome because I was able to identify design and trade-offs.
 
 ### Narrative
 
-The first and most time-consuming goal was to implement a local database to accommodate when the user is offline and making changes in the app. I am fully aware that Firestore’s SDK already queues writes made offline, but if the app was terminated before connection is restored, those changes could be lost. Additionally, having this done in the app rather than depending on Firestore ensures that the data persists since Firestore’s cache can be cleared. The app will also control the sync, conflict resolution, and the local data source rather than relying on whatever Firestore's cache does. The other goal for this enhancement was extra security rules in Firestore, composite indexes, and server-side pagination.
+The first and most time-consuming goal was to implement a local database to accommodate users making changes while offline. I am fully aware that Firestore’s SDK already queues writes made offline, but if the app was terminated before connection is restored, those changes could be lost. Additionally, having this done in the app rather than depending on Firestore ensures that the data persists since Firestore’s cache can be cleared. The app will also control the sync, conflict resolution, and the local data source rather than relying on whatever Firestore's cache does. The other goal for this enhancement was extra security rules in Firestore, composite indexes, and server-side pagination.
     
 #### SQLite / Room
 
@@ -214,33 +214,35 @@ This enhancement demonstrated my ability to add features that enhance user exper
 
 > Demonstrate an ability to use well-founded and innovative techniques, skills, and tools in computing practices for the purpose of implementing computer solutions that deliver value and accomplish industry-specific goals.
 
-This was met by the techniques and tools used to complete the enhancement, including Room/SQLite with a DAO, TypeConverters, indexes, and transactions. Offline-first sync with cursor pagination, a composite index, and soft deletes. Firebase console, Logcat, and airplane mode testing.
+I met this outcome through the techniques and tools used to complete the enhancement, including Room/SQLite with a DAO, TypeConverters, indexes, and transactions. I implemented offline-first synchronization using cursor pagination, a composite index, and soft deletes. I also used the Firebase Console, Logcat, and airplane mode testing to validate the implementation.
 
 **Course Outcome 5:**
 
 > Develop a security mindset that anticipates adversarial exploits in software architecture and designs to expose potential vulnerabilities, mitigate design flaws, and ensure privacy and enhanced security of data and resources.
 
-This was met by Firestone rules like owner-only access, a get/list split, an enforce page limit of 50, field validation, and the attribute allowlist. Checking Logcat helped narrow down a typo I had in the rules and a rule that blocked an ownerless write.
+This was met by Firestore rules like owner-only access, a get/list split, an enforced page limit of 50, field validation, and the attribute allowlist. Checking Logcat helped narrow down a typo I had in the rules and a rule that blocked an ownerless write.
     
   </div>
 {% include artifact-panel.html url="https://github.com/cobrien-snhu/Shelfy/tree/enhancement-three" %}
 </section>
 
-<section class="enhancement" id="additional-improvements">
-## Don'tchya Know?
-
-**Login and accounts**
-  - Stay signed in: reopening the app skips login, even offline (win for Guests)
-  - LoginViewModel handles sign-in, sign-up, guest login, loading state, and errors
-  - Sign out that clears the back stack
-  - Guest sign-out warning: guest items can't be recovered
-  - Data cleanup on sign-out: repositories reset and the local database is wiped
-
-**Screens and behavior**
-  - HomeViewModel for the dashboard (MediatorLiveData for counts, Transformation.map for the welcome name)
-  - Low-stock alerts as local notifications, replacing SMS requirement from the original assignment rubric
-  - Snackbar feedback throughout the app, styled in the theme, replacing all Toasts
-  - QR Scanner permissions: asks once, no repeated dialogs, plus a Snackbar with a Settings shortcut
-  - QR code sharing fix: read permissions granted to the receiving app
-  - Forced light mode (for now), bottom nav height fix, UI polish
+<section class="enhancement" id="additional-improvements" markdown="1">
+  
+  ## Don'tcha Know?
+  
+  **Login and accounts**
+    - Stay signed in: reopening the app skips login, even offline (win for Guests)
+    - LoginViewModel handles sign-in, sign-up, guest login, loading state, and errors
+    - Sign out that clears the back stack
+    - Guest sign-out warning: guest items can't be recovered
+    - Data cleanup on sign-out: repositories reset and the local database is wiped
+  
+  **Screens and behavior**
+    - HomeViewModel for the dashboard (MediatorLiveData for counts, Transformation.map for the welcome name)
+    - Low-stock alerts as local notifications, replacing SMS requirement from the original assignment rubric
+    - Snackbar feedback throughout the app, styled in the theme, replacing all Toasts
+    - QR Scanner permissions: asks once, no repeated dialogs, plus a Snackbar with a Settings shortcut
+    - QR code sharing fix: read permissions granted to the receiving app
+    - Forced light mode (for now), bottom nav height fix, UI polish
+    
 </section>
