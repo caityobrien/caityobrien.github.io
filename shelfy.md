@@ -146,7 +146,6 @@ I completed the custom attributes from the last enhancement. The user will be ab
 
   - Implemented Radix Trie search: The list would tear-down and rebuild with every keystroke which costed O(n*m). The radix trie with edge splitting and the debounced search changed that to O(k+r)
   - Multi-word search: using set intersection ("claw ham")
-  - Debounced 
 
 #### Improve List Building
 
