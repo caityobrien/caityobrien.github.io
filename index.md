@@ -19,7 +19,7 @@ layout: page
 </section>
    
 ## About<br/>
-Hi, I'm Caitlyn O'Brien, a computer science student at Southern New Hampshire University with a passion for software development, problem-solving, and continuous learning. 
+Hi, I'm Caitlyn O'Brien, a computer science student at Southern New Hampshire University with a passion for software development, problem-solving, and continuous learning. I enjoy understanding how things work, identifying opportunities for improvement, and creating practical solutions.
 
 For me, software development is an opportunity to turn curiosity into something useful.
 
@@ -31,7 +31,7 @@ My interests span mobile application development, game development, software arc
 
 The coursework exposed me to a variety of disciplines within computer science, helping me identify where my strengths and interests align. While I recognize the importance of cybersecurity, I discovered that my passion aligns more with software development and creative problem-solving. The skills I've acquired have already been helping me in my current employment since I work with code everyday and a system that is easier understood with a deep knowledge of how programs work.
 
-Something I've been told is that I'm never satisfied with something simply *working*. I need to know how it works, whether it could work better, and how to make it more maintainable. I enjoy understanding how things work, identifying opportunities for improvement, and creating practical solutions.
+Something I've been told is that I'm never satisfied with something simply *working*. I need to know how it works, whether it could work better, and how to make it more maintainable.
 
 For example, in my CS 210 Programming Languages class, we created an investment calculator for a fake banking app that would ask a user for the Initial Investment Amount, Monthly Deposit, Annual Interest, and Number of Years then output their Balance and Interest With Additional Monthly Deposits and Balance and Interest Without Additional Monthly Deposits. The requirements for this assignment were that it had to be formatted a specific way which included a header with a line of asterisks or dashes. Well, instead of figuring out how many characters were required for each header, I created two methods that would adjust with the length of the header titles.
 
