@@ -152,10 +152,55 @@ html {
     border-radius: 8px;
     padding: 16px;
     max-height: 400px;
-    overflow-x: auto;
-    overflow-y: auto;
+    overflow: auto;
     font-size: 0.85rem;
     line-height: 1.6;
+}
+
+// Dark theme syntax highlighting
+.typeset .highlight {
+    color: $bodyColour;
+
+    // Comments
+    .c, .c1, .cm, .cs, .cp {
+        color: $secondaryTextColour;
+        font-style: italic;
+    }
+
+    // Keywords
+    .k, .kc, .kd, .kn, .kp, .kr {
+        color: $accentColour;
+    }
+
+    // Data types and classes
+    .kt, .nc, .nn {
+        color: $secondaryAccentColour;
+    }
+
+    // Functions
+    .nf, .fm {
+        color: #E5C07B;
+    }
+
+    // Operators and punctuation
+    .o, .ow, .p {
+        color: $bodyColour;
+    }
+
+    // Numbers
+    .m, .mi, .mf, .mh, .mo, .il {
+        color: #8FC7C1;
+    }
+
+    // Strings and characters
+    .s, .s1, .s2, .sc, .se, .sb, .sd, .sh, .sr, .ss {
+        color: #B8CC94;
+    }
+
+    // Variables and identifiers
+    .n, .na, .nb, .nv, .ni {
+        color: $bodyColour;
+    }
 }
 
 // Featured project card
