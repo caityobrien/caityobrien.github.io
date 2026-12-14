@@ -56,10 +56,13 @@ Shelfy is a cozy, cabin-inspired Android app for keeping track of an inventory o
   </div>
   <div class="enhancement-content" markdown="1">
 
-### Initial Plan:
-
 #### Architecture
 
+I was woefully unprepared for how much work this was going to be and therefore, needed to push the custom attributes "to the next sprint" (enhancement two). I did get some initial Firestore rules set up in this enhancement though, which was something I originally planned in Enhancement Three. Specifically, the rules would check that the request userId attempting to create/read/write was the same userId assigned to that resource.<br>
+    Firestore Rules:<br>
+    <img src="/assets/images/EnhancementOne_FirestoreRules.png"
+         alt="Shelfy's original architecture"
+         width="600">
   - MVVM refactor of every screen: Fragments -> ViewModels -> Repositories -> data sources
     
     Original Architecture:
@@ -96,6 +99,7 @@ Shelfy is a cozy, cabin-inspired Android app for keeping track of an inventory o
 {% include artifact-panel.html url="https://github.com/cobrien-snhu/Shelfy/tree/enhancement-one" %}
 </section>
 <br/>
+
 <!-- Enhancement Two -->
 <section class="enhancement" id="enhancement-two">
   <div class="enhancement-header">
@@ -105,12 +109,26 @@ Shelfy is a cozy, cabin-inspired Android app for keeping track of an inventory o
       <h2>Algorithms and Data Structure</h2>
     </div>
   </div>
-  <div class="enhancement-content" markdown="2">
-    <!-- narrative goes here -->
+  <div class="enhancement-content" markdown="1">
+    
+#### Improve Inventory Search
+
+  - Implemented Radix Trie search: The list would tear-down and rebuild with every keystroke which costed O(n*m). The radix trie with edge splitting and the debounced search changed that to O(k+r)
+  - Multi-word search: using set intersection ("claw ham")
+  - Debounced 
+
+#### Improve List Building
+
+  - Added ListAdapter + DiffUtil: replaced "notifyDataSetChanged()" so only the rows that changed were updated
+  - Moved filtering into the ViewModel with MediatorLiveData (search + low stock + sort)
+  - Comparator-based sorts with undated items placed last
+  - Added JUnit tests for trie search and attribute validator, including split and boundary cases
+    
   </div>
 {% include artifact-panel.html url="https://github.com/cobrien-snhu/Shelfy/tree/enhancement-two" %}
 </section>
 <br/>
+
 <!-- Enhancement Three -->
 <section class="enhancement" id="enhancement-three">
   <div class="enhancement-header">
@@ -120,12 +138,26 @@ Shelfy is a cozy, cabin-inspired Android app for keeping track of an inventory o
       <h2>Databases</h2>
     </div>
   </div>
-  <div class="enhancement-content" markdown="3">
-    <!-- narrative goes here -->
+  <div class="enhancement-content" markdown="1">
+    
+#### SQLite / Room
+
+  - Added Room (SQLite) local database: entity, DAO, TypeConverter (map <-> JSON), local database class
+  - Offline support: the screens read from Room, so items show without internet
+  - Local-first saves: add and edit work offline, and Firestore updates later
+  - Per-user local data: switchMap on the signed-in user
+  - Paged-incremental sync: limit + startAfter cursor, replacing the real-time listener
+  - Composite index: userId + lastModified
+  - Soft deletes so deletions sync to other devices
+  - "@Transaction" for applying sync pages
+  - Firestore rules: get/list split, enforced page limit of 50, field validation (types, ranges, lengths), custom attribute allowList, and null-tolerant optional fields
+    
   </div>
 {% include artifact-panel.html url="https://github.com/cobrien-snhu/Shelfy/tree/enhancement-three" %}
+</section>
 
-## Other work completed
+<section class="enhancement" id="additional-improvements">
+## Additional Improvements
 
 **Login and accounts**
   - Stay signed in: reopening the app skips login, even offline (win for Guests)
