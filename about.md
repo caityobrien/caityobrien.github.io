@@ -14,7 +14,7 @@ article_class: wide-article
    <p>I like figuring out how things work, making them better, and turning curiosity into something useful.</p>
 
    <div class="hero-actions">
-      <a href="/#projects" class="btn-primary">Explore My Work</a>
+      <a href="/projects" class="btn-primary">Explore My Work</a>
       <a href="#professional-self-assessment" class="btn-secondary">Read My Self-Assessment</a>
    </div>
 </section>
