@@ -39,7 +39,7 @@ Shelfy is a cozy, cabin-inspired Android app for keeping track of an inventory o
 
 ## Shelfy: The Original
 
-{% include artifact-panel.html url="https://github.com/cobrien-snhu/Shelfy/tree/original-artifact" %}
+{% include artifact-panel.html url="https://github.com/caityobrien/Shelfy/tree/original-artifact" %}
 <br/>
 ## Shelfy Code Review Video
 {% include video-player.html video_id="FE8pGj7zcKc" title="2026 Capstone Project Code Review" %}
@@ -121,7 +121,7 @@ This was met because I started Firestore rules early with the UID check and enfo
        width="600">
     
   </div>
-{% include artifact-panel.html url="https://github.com/cobrien-snhu/Shelfy/tree/enhancement-one" %}
+{% include artifact-panel.html url="https://github.com/caityobrien/Shelfy/tree/enhancement-one" %}
 </section>
 <br/>
 
@@ -173,7 +173,7 @@ I explained the complexity of this functionality for both audiences: using Big-O
 I met these course outcomes because I was able to identify design alternatives and their trade-offs. I chose the Radix Trie over the standard trie (memory) and a sorted array (speed). I accepted the prefix-matching and rebuild-on-change as deliberate trade-offs. The search improved from O(n x m) to O(k + r) with debounce reducing how often it runs.
     
   </div>
-{% include artifact-panel.html url="https://github.com/cobrien-snhu/Shelfy/tree/enhancement-two" %}
+{% include artifact-panel.html url="https://github.com/caityobrien/Shelfy/tree/enhancement-two" %}
 </section>
 <br/>
 
@@ -223,7 +223,7 @@ I met this outcome through the techniques and tools used to complete the enhance
 This was met by Firestore rules like owner-only access, a get/list split, an enforced page limit of 50, field validation, and the attribute allowlist. Checking Logcat helped narrow down a typo I had in the rules and a rule that blocked an ownerless write.
     
   </div>
-{% include artifact-panel.html url="https://github.com/cobrien-snhu/Shelfy/tree/enhancement-three" %}
+{% include artifact-panel.html url="https://github.com/caityobrien/Shelfy/tree/enhancement-three" %}
 </section>
 
 <section class="enhancement" id="additional-improvements" markdown="1">
@@ -254,5 +254,5 @@ Development continued beyond the three planned capstone enhancements. The tagged
   - Sensitive changes require a recent sign-in, and email changes must be verified before they take effect
   - Friendly auth errors: users never see raw Firebase error messages
   
-  {% include artifact-panel.html url="https://github.com/cobrien-snhu/Shelfy/tree/enhancedVersion" %}
+  {% include artifact-panel.html url="https://github.com/caityobrien/Shelfy/tree/enhancedVersion" %}
 </section>
