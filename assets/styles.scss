@@ -276,6 +276,15 @@ html {
   }
 }
 
+@media (min-width: 1024px) {
+    .article.article--page.wide-article {
+        width: 100%;
+        max-width: 800px;
+        flex-basis: auto;
+        margin-inline: auto;
+    }
+}
+
 // project toc
 .project-toc {
   background-color: $surfaceColour;
