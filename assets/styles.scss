@@ -447,3 +447,20 @@ html {
     margin-top: 16px;
 }
 
+.typeset .about-sunset {
+    margin: 0 0 2rem;
+}
+
+.typeset .about-sunset img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+.typeset .about-sunset figcaption {
+    margin-top: 0.625rem;
+    color: $secondaryTextColour;
+    font-size: 0.875rem;
+    text-align: center;
+}
