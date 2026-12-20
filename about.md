@@ -4,7 +4,6 @@ title: About
 permalink: /about/
 ---
 
-## About<br/>
 Hi, I'm Caitlyn O'Brien, a computer science student at Southern New Hampshire University with a passion for software development, problem-solving, and continuous learning. I enjoy understanding how things work, identifying opportunities for improvement, and creating practical solutions.
 
 For me, software development is an opportunity to turn curiosity into something useful.
