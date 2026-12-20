@@ -2,6 +2,7 @@
 layout: page
 title: Shelfy
 permalink: /shelfy/
+article_class: wide-article
 ---
 
 <div class="project-toc">
