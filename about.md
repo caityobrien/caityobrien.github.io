@@ -20,7 +20,7 @@ permalink: /about/
 
 <figure class="about-sunset">
   <img
-    src="{{ '/assets/20260806_203104.jpg' | relative_url }}"
+    src="{{ '/20260806_203104.jpg' | relative_url }}"
     alt="An orange sunset behind silhouetted grasses in northwest Minnesota"
     loading="lazy">
   <figcaption>A little piece of northwest Minnesota.</figcaption>
