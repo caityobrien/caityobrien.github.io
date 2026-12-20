@@ -18,6 +18,14 @@ permalink: /about/
    </div>
 </section>
 
+<figure class="about-sunset">
+  <img
+    src="{{ '/assets/20260806_203104.jpg' | relative_url }}"
+    alt="An orange sunset behind silhouetted grasses in northwest Minnesota"
+    loading="lazy">
+  <figcaption>A little piece of northwest Minnesota.</figcaption>
+</figure>
+
 Hello, I'm Caitlyn O'Brien, a computer science graduate with a passion for software development, problem-solving, and continuous learning. I enjoy understanding how things work, identifying opportunities for improvement, and creating practical solutions.
 
 For me, software development is an opportunity to turn curiosity into something useful.
