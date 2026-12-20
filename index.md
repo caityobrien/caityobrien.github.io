@@ -19,7 +19,7 @@ article_class: wide-article
 </section>
 
 
-## Projects<br/>
+## Featured Projects<br/>
 <div class="project-card">
    <div class="project-info">
       <span class="section-eyebrow">Featured Capstone Project</span>
