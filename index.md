@@ -13,7 +13,7 @@ layout: page
 
    <div class="hero-actions">
       <a href="#projects" class="btn-primary">Explore My Work</a>
-      <a href="https://github.com/cobrien-snhu" class="btn-secondary">GitHub</a>
+      <a href="https://github.com/caityobrien" class="btn-secondary">GitHub</a>
    </div>
 </section>
    
