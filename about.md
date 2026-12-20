@@ -1,5 +1,7 @@
 ---
 layout: page
+title: About
+hide_page_heading: true
 permalink: /about/
 ---
 
