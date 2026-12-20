@@ -6,19 +6,24 @@ layout: default
 
 <main class="main  container">
 
-  <article class="article  article--page  content  typeset">
+  <article class="article article--page content typeset {{ page.article_class }}">
 
-{% unless page.hide_page_heading %}
-{% assign heading = page.title | strip %}
-{% if heading != "" %}
+    {% unless page.hide_page_heading %}
+
+    {% assign heading = page.title | strip %}
+
+    {% if heading != "" %}
+    
     <h1>{{ page.title }}</h1>
-{% endif %}
-{% endunless %}
 
+    {% endif %}
+
+    {% endunless %}
+  
     {{ content }}
 
   </article>
-
+  
   {% if page.aside == true %}{% include site-aside.html %}{% endif %}
 
 </main>
