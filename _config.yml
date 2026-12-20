@@ -9,10 +9,10 @@ navigation_header:
 - title: Home
   url: /
 - title: About
-  url: /about
+  url: /about/
 - title: Projects
-  url: /#projects
-# - title: Skills
-#   url: /#skills
-# - title: Contact
-#   url: /#contact
+  url: /projects/
+- title: Skills
+  url: /skills/
+- title: Contact
+  url: /contact/
