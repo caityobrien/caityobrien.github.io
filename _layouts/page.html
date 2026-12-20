@@ -1,0 +1,26 @@
+---
+layout: default
+---
+
+{% include site-header.html %}
+
+<main class="main  container">
+
+  <article class="article  article--page  content  typeset">
+
+{% unless page.hide_page_heading %}
+{% assign heading = page.title | strip %}
+{% if heading != "" %}
+    <h1>{{ page.title }}</h1>
+{% endif %}
+{% endunless %}
+
+    {{ content }}
+
+  </article>
+
+  {% if page.aside == true %}{% include site-aside.html %}{% endif %}
+
+</main>
+
+{% include site-footer.html %}
