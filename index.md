@@ -1,6 +1,7 @@
 ---
 layout: page
-<!-- title: Caitlyn OBrien -->
+title: Caitlyn OBrien
+article_class: wide-article
 ---
 
 <section class="hero">
