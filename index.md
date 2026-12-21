@@ -1,5 +1,6 @@
 ---
 layout: page
+hide_page_heading: true
 article_class: wide-article
 ---
 
