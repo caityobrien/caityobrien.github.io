@@ -97,9 +97,11 @@ void static printWODHeader() {
 	}
 }
 ```
-I've always preferred a creative problem-solving solution rather than admit defeat and fold my cards.
 
 ### Solving a Data Import Problem
+
+I've always preferred a creative problem-solving solution rather than admit defeat and fold my cards.
+
 
 For example, during my very first CS class, Intro to Struct Databases DAD-220, I ran into a snag in week 4 and couldn't complete an assignment where I needed to import data from a .csv into tables. I had reached out to my professor and after a few emails back-and-forth, he was also unable to figure out why I was encountering these issues and said I could skip the import step and complete the rest of the assignment as much as I could. However, being the stubborn person I am and having a little bit of excel knowledge, I decided to write a formula that created the syntax required to "manually" import 38,159 records all at once:
 
@@ -107,7 +109,7 @@ For example, during my very first CS class, Intro to Struct Databases DAD-220, I
      alt="Example from DAD 220 class"
      width="600">
 
-Later, I ended up figuring out that my syntax was wrong. So, not only was I the problem, I was also the creative soltuion.
+Later, I ended up figuring out that my syntax was wrong. So, not only was I the problem, I was also the creative solution.
 
 ### Leading an Unreal Engine Team
 	 
