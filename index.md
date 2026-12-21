@@ -1,6 +1,5 @@
 ---
 layout: page
-title: Caitlyn OBrien
 article_class: wide-article
 ---
 
