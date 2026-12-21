@@ -14,6 +14,7 @@ article_class: wide-article
     <a href="#enhancement-one">Enhancement One -></a>
     <a href="#enhancement-two">Enhancement Two -></a>
     <a href="#enhancement-three">Enhancement Three -></a>
+<a href="#additional-improvements">Additional Improvements -></a>
   </nav>
 </div>
 
