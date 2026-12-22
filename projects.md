@@ -1,7 +1,7 @@
 ---
 layout: page
-title: Projects
 permalink: /projects/
+hide_page_heading: true
 article_class: wide-article
 ---
 
